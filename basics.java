@@ -3,3 +3,10 @@ public class basics{ //This line defines a class name basics
         System.out.println("Hello World!"); //Prints the text followed by a new line.
     }
 }
+//Comments in JAVA: // this means single line comments.
+/*
+This means comment in Multiple Lines"
+*/
+/**
+ This represent Documentation Comment: Used to generate official Java documentation using Javadoc.
+ */
